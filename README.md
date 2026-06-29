@@ -5,7 +5,7 @@ public class SimpleJenkinsTrigger {
     public static void main(String[] args) {
         try {
             // Replace with your Jenkins URL and Job Name
-            String jenkinsUrl = "http://localhost:8080/job/YOUR_JOB_NAME/build?token=MY_SECRET_TOKEN";
+            String jenkinsUrl = "my new project execution";
             
             URL url = new URL(jenkinsUrl);
             HttpURLConnection connection = (HttpURLConnection) url.openConnection();
